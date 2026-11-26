@@ -212,7 +212,7 @@ onedata-3p:
         enabled: false
     onedata_anti_affinity_enabled: *onedata_anti_affinity_enabled
     panelExtraOverlayConfigs:
-      custom-onenv.config: |-
+      couchbase-onenv.config: |-
         [{onepanel, [
           {couchbase_cmd, 'COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server'},
           {couchbase_server_quota, 1024},
@@ -283,7 +283,7 @@ onedata-3p:
     geoLongitude: 19.9450
     enabled: *oneprovider_krakow_enabled
     panelExtraOverlayConfigs:
-      custom-onenv.config: |-
+      couchbase-onenv.config: |-
         [{onepanel, [
           {couchbase_cmd, 'COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server'},
           {couchbase_server_quota, 1024},
