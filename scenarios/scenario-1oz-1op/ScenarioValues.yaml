@@ -214,7 +214,7 @@ onedata-3p:
     panelExtraOverlayConfigs:
       couchbase-onenv.config: |-
         [{onepanel, [
-          {couchbase_cmd, 'COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server'},
+          {couchbase_cmd, "COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server"},
           {couchbase_server_quota, 1024},
           {couchbase_bucket_quota, 1024}
         ]}].
@@ -285,7 +285,7 @@ onedata-3p:
     panelExtraOverlayConfigs:
       couchbase-onenv.config: |-
         [{onepanel, [
-          {couchbase_cmd, 'COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server'},
+          {couchbase_cmd, "COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server"},
           {couchbase_server_quota, 1024},
           {couchbase_bucket_quota, 1024}
         ]}].
