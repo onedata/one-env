@@ -197,6 +197,13 @@ onedata-3p:
       generate-certificates:
         enabled: false
     onedata_anti_affinity_enabled: *onedata_anti_affinity_enabled
+    panelExtraOverlayConfigs:
+      couchbase-onenv.config: |-
+        [{onepanel, [
+          {couchbase_cmd, "COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server"},
+          {couchbase_server_quota, 1024},
+          {couchbase_bucket_quota, 1024}
+        ]}].
     panelOverlayConfig: |-
       [].
     workerOverlayConfig: |-
@@ -278,6 +285,13 @@ onedata-3p:
     cluster_config: *oneprovider_cluster_configs
 
     panelOverlayConfig: *oneprovidersPanelOverlayConfig
+    panelExtraOverlayConfigs:
+      couchbase-onenv.config: |-
+        [{onepanel, [
+          {couchbase_cmd, "COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server"},
+          {couchbase_server_quota, 1024},
+          {couchbase_bucket_quota, 1024}
+        ]}].
     workerOverlayConfig: *oneprovidersWorkerOverlayConfig
 
     envs: *erlang_related_envs
@@ -445,6 +459,13 @@ onedata-3p:
     cluster_config: *oneprovider_cluster_configs
 
     panelOverlayConfig: *oneprovidersPanelOverlayConfig
+    panelExtraOverlayConfigs:
+      couchbase-onenv.config: |-
+        [{onepanel, [
+          {couchbase_cmd, "COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server"},
+          {couchbase_server_quota, 1024},
+          {couchbase_bucket_quota, 1024}
+        ]}].
     workerOverlayConfig: *oneprovidersWorkerOverlayConfig
 
     envs: *erlang_related_envs
@@ -576,6 +597,13 @@ onedata-3p:
     onedata_anti_affinity_enabled: *onedata_anti_affinity_enabled
 
     panelOverlayConfig: *oneprovidersPanelOverlayConfig
+    panelExtraOverlayConfigs:
+      couchbase-onenv.config: |-
+        [{onepanel, [
+          {couchbase_cmd, "COUCHBASE_NUM_VBUCKETS=64 /etc/init.d/couchbase-server"},
+          {couchbase_server_quota, 1024},
+          {couchbase_bucket_quota, 1024}
+        ]}].
     workerOverlayConfig: *oneprovidersWorkerOverlayConfig
 
     envs: *erlang_related_envs
