@@ -261,6 +261,7 @@ onedata-3p:
     elasticsearch:
       enabled: &elasticsearch_enabled false
       elasticsearch:
+        imageTag: "7.17.29"
         persistence:
           enabled: true
           annotations: {}
